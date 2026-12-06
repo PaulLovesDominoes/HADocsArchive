@@ -1,0 +1,947 @@
+{
+  "contents": [
+    {
+      "name": "Batch 1.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 3967865,
+        "modified": "2020-08-23T21:34:26",
+        "created": "2020-08-23T21:34:26",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "166362240b568a62317257e3beb104b8",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 10.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10690497,
+        "modified": "2020-08-23T21:34:32",
+        "created": "2020-08-23T21:34:31",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "7dd746346ccc394283ea364ae2ee26ec",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 11.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10394703,
+        "modified": "2020-08-23T21:34:32",
+        "created": "2020-08-23T21:34:31",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "acc9def308d4a19c22383c991143898c",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 12.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10895793,
+        "modified": "2020-08-23T21:34:33",
+        "created": "2020-08-23T21:34:32",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "fa136e720eb0c9499e34c1db1151929c",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 13.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10967815,
+        "modified": "2020-08-23T21:34:33",
+        "created": "2020-08-23T21:34:33",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "08053588afe8c8c21b83302c3555fb44",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 14.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 9519228,
+        "modified": "2020-08-23T21:34:33",
+        "created": "2020-08-23T21:34:33",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "4d5b175c4d95386ce81d8bf4228cab3d",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 15.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11517477,
+        "modified": "2020-08-23T21:34:34",
+        "created": "2020-08-23T21:34:34",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "d1fe2f0e2fcfb515afb35bf4733fd8dc",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 16.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 9263162,
+        "modified": "2020-08-23T21:34:35",
+        "created": "2020-08-23T21:34:34",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "10e4d46f29ea7273fcb77d73696e77c0",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 17.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10858863,
+        "modified": "2020-08-23T21:34:35",
+        "created": "2020-08-23T21:34:35",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "995273690e29a31eb80a490db0518c09",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 18.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11433389,
+        "modified": "2020-08-23T21:34:36",
+        "created": "2020-08-23T21:34:35",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "14f98b74ce0c1233837c5a10769a3045",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 19.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11685360,
+        "modified": "2020-08-23T21:34:36",
+        "created": "2020-08-23T21:34:36",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "c980cffb7383d231a794c0f10559e92e",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 2.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 6547739,
+        "modified": "2020-08-23T21:34:26",
+        "created": "2020-08-23T21:34:26",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "9697123e75990760d56c3ebc7f1c922b",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 20.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11700457,
+        "modified": "2020-08-23T21:34:37",
+        "created": "2020-08-23T21:34:37",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "57eabe9e435e797df9deb74ec469b9c5",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 21.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 12558719,
+        "modified": "2020-08-23T21:34:38",
+        "created": "2020-08-23T21:34:37",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "0854b173b1986a12d3b7401512fde6d0",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 22.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11043646,
+        "modified": "2020-08-23T21:34:39",
+        "created": "2020-08-23T21:34:38",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "3fffd2297f17a50d38079871597866bc",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 23.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11725716,
+        "modified": "2020-08-23T21:34:39",
+        "created": "2020-08-23T21:34:38",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "a30a1d708490e60ad4ccd2e6372e9d56",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 24.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11380284,
+        "modified": "2020-08-23T21:34:40",
+        "created": "2020-08-23T21:34:39",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "be29c23be54ca3c504a93b562c482275",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 25.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 12161657,
+        "modified": "2020-08-23T21:34:40",
+        "created": "2020-08-23T21:34:40",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "7fc0080eec1571382fa7757532540916",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 26.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10655998,
+        "modified": "2020-08-23T21:34:41",
+        "created": "2020-08-23T21:34:40",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "8ad24c3c8c357ae71ee5896b8c2fd116",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 27.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10033132,
+        "modified": "2020-08-23T21:34:41",
+        "created": "2020-08-23T21:34:41",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "9f4b0cef570b43d28242aa19befb2298",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 28.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 8067809,
+        "modified": "2020-08-23T21:34:41",
+        "created": "2020-08-23T21:34:41",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "b7eda45cec05bc3ffac0e6dfe8ad554a",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 29.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 7754121,
+        "modified": "2020-08-23T21:34:42",
+        "created": "2020-08-23T21:34:42",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "7fc9c3fb40dbe74ccf0fc45b9e8ea294",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 3.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 8705873,
+        "modified": "2020-08-23T21:34:27",
+        "created": "2020-08-23T21:34:27",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "4e4e4cd0e4e1a0f61363bd306d60bcdf",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 30.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11312307,
+        "modified": "2020-08-23T21:34:43",
+        "created": "2020-08-23T21:34:42",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "25c1614ab69e0fd04fd12df580d3e5c2",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 31.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 9330332,
+        "modified": "2020-08-23T21:34:43",
+        "created": "2020-08-23T21:34:43",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "1e311c6602fac969569bb007a0cfbb75",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 32.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10705006,
+        "modified": "2020-08-23T21:34:44",
+        "created": "2020-08-23T21:34:43",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "01fed68efba485bc2c695513c9a56bbb",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 33.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 7943730,
+        "modified": "2020-08-23T21:34:44",
+        "created": "2020-08-23T21:34:44",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "ddd393a316b227c422b716dc7ca553d4",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 34.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 7580983,
+        "modified": "2020-08-23T21:34:45",
+        "created": "2020-08-23T21:34:45",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "daf7ae36d0843bd04aba43858a569d4e",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 35.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 6691279,
+        "modified": "2020-08-23T21:34:45",
+        "created": "2020-08-23T21:34:45",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "66a64b670cc314f716195c8bede02d9f",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 36.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10336245,
+        "modified": "2020-08-23T21:34:46",
+        "created": "2020-08-23T21:34:45",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "22281bc12c7975a015ae8c356af4184d",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 37.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 8414445,
+        "modified": "2020-08-23T21:34:46",
+        "created": "2020-08-23T21:34:46",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "db99f835c7410a27de3e890b14cec32b",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 38.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 9299991,
+        "modified": "2020-08-23T21:34:47",
+        "created": "2020-08-23T21:34:46",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "8e6128461f611fc825bce0fdaf58dad4",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 39.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 8623115,
+        "modified": "2020-08-23T21:34:47",
+        "created": "2020-08-23T21:34:47",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "df77e87200ccb70d01772020fbbee6dc",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 4.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11822822,
+        "modified": "2020-08-23T21:34:27",
+        "created": "2020-08-23T21:34:27",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "40b423e94559960c3d335e8847998e1f",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 40.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 15601209,
+        "modified": "2020-08-23T21:34:48",
+        "created": "2020-08-23T21:34:48",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "c58fd29a03aa0d6e81148b5d07fb8854",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 5.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11291159,
+        "modified": "2020-08-23T21:34:29",
+        "created": "2020-08-23T21:34:28",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "e912aac71eb6c1046e6f33d44b226b96",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 6.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10936368,
+        "modified": "2020-08-23T21:34:29",
+        "created": "2020-08-23T21:34:29",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "87797e7150253d63900e72eec0c9d2f6",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 7.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10732234,
+        "modified": "2020-08-23T21:34:30",
+        "created": "2020-08-23T21:34:29",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "d58672845166dde7108e2c45ced6a9e1",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 8.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 11408255,
+        "modified": "2020-08-23T21:34:30",
+        "created": "2020-08-23T21:34:30",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "e0198050317f3bf7d3220f01e2e40dc4",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch 9.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 10414326,
+        "modified": "2020-08-23T21:34:30",
+        "created": "2020-08-23T21:34:30",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "1aaf9218c52f974b97e3b04d404ec614",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "Batch.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 14295967,
+        "modified": "2020-08-23T21:34:26",
+        "created": "2020-08-23T21:34:26",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "2aae8dcecea30f8957900d69e341df26",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7016
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "took" : 2,
+  "timed_out" : false,
+  "_shards" : {
+    "total" : 1,
+    "successful" : 1,
+    "skipped" : 0,
+    "failed" : 0
+  },
+  "hits" : {
+    "total" : {
+      "value" : 10000,
+      "relation" : "gte"
+    },
+    "max_score" : 1.0,
+    "hits" : [
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Bound Letters - 1972 Sept. - December/Photo Jan 01, 12 48 26 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Bound Letters - 1972 Sept. - December\Photo Jan 01, 12 48 26 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Bound Letters - 1972 Sept. - December",
+          "storage_parent" : "Weiss Memories/Box 11/Bound Letters - 1972 Sept. - December",
+          "type" : "object",
+          "name" : "Photo Jan 01, 12 48 26 PM.jpg",
+          "name_sort1" : "Photo Jan 01, 12 48 26 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 3353296,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:22:03",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "680fef9593a984008b7f4e96c94a5a30",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Jan 01, 12 48 26 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Bound Letters - 1973 January - June/Photo Dec 31, 11 43 02 AM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Bound Letters - 1973 January - June\Photo Dec 31, 11 43 02 AM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Bound Letters - 1973 January - June",
+          "storage_parent" : "Weiss Memories/Box 11/Bound Letters - 1973 January - June",
+          "type" : "object",
+          "name" : "Photo Dec 31, 11 43 02 AM.jpg",
+          "name_sort1" : "Photo Dec 31, 11 43 02 AM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 3071259,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:21:55",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "82c9e89c5ecad2d9efdd13b891092b47",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Dec 31, 11 43 02 AM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Bound Letters - 1973 July - December/Photo Dec 30, 11 52 01 AM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Bound Letters - 1973 July - December\Photo Dec 30, 11 52 01 AM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Bound Letters - 1973 July - December",
+          "storage_parent" : "Weiss Memories/Box 11/Bound Letters - 1973 July - December",
+          "type" : "object",
+          "name" : "Photo Dec 30, 11 52 01 AM.jpg",
+          "name_sort1" : "Photo Dec 30, 11 52 01 AM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 2866171,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:21:41",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "698cd4fbaa5f679e156c6981f25731c8",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Dec 30, 11 52 01 AM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Bound Letters - 1974 July - December/Photo Dec 29, 5 48 02 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Bound Letters - 1974 July - December\Photo Dec 29, 5 48 02 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Bound Letters - 1974 July - December",
+          "storage_parent" : "Weiss Memories/Box 11/Bound Letters - 1974 July - December",
+          "type" : "object",
+          "name" : "Photo Dec 29, 5 48 02 PM.jpg",
+          "name_sort1" : "Photo Dec 29, 5 48 02 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 4285664,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:19:38",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "80482876c61f916977fdcea03ff87371",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Dec 29, 5 48 02 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Bound Letters - 1975 January - July/Photo Jan 01, 12 48 49 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Bound Letters - 1975 January - July\Photo Jan 01, 12 48 49 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Bound Letters - 1975 January - July",
+          "storage_parent" : "Weiss Memories/Box 11/Bound Letters - 1975 January - July",
+          "type" : "object",
+          "name" : "Photo Jan 01, 12 48 49 PM.jpg",
+          "name_sort1" : "Photo Jan 01, 12 48 49 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 3554095,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T23:21:55",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "c3e4a57df512222f196955410ca689c0",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Jan 01, 12 48 49 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Bound Letters - 1975 July - December/Photo Dec 29, 6 04 26 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Bound Letters - 1975 July - December\Photo Dec 29, 6 04 26 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Bound Letters - 1975 July - December",
+          "storage_parent" : "Weiss Memories/Box 11/Bound Letters - 1975 July - December",
+          "type" : "object",
+          "name" : "Photo Dec 29, 6 04 26 PM.jpg",
+          "name_sort1" : "Photo Dec 29, 6 04 26 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 4033238,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:19:51",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "d3d0d0c8adc0d5fa65d1c3cba3775d65",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Dec 29, 6 04 26 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/HECO 1990 Video/Photo Dec 31, 10 14 52 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\HECO 1990 Video\Photo Dec 31, 10 14 52 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/HECO 1990 Video",
+          "storage_parent" : "Weiss Memories/Box 11/HECO 1990 Video",
+          "type" : "object",
+          "name" : "Photo Dec 31, 10 14 52 PM.jpg",
+          "name_sort1" : "Photo Dec 31, 10 14 52 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 3329534,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:21:46",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "ecca2955ad0bd480be1f5bf8e48f74b9",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Dec 31, 10 14 52 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Mary and Paul Nelson Wedding - Peabody Library Bookmark""",
+          "parent" : "Weiss Memories/Box 11",
+          "storage_parent" : "Weiss Memories/Box 11",
+          "type" : "container",
+          "name" : "Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+          "name_sort1" : "Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "desc_md" : {
+            "title" : "Mary and Paul Nelson Wedding - Peabody Library Bookmark"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark/Photo Nov 03, 3 17 22 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Mary and Paul Nelson Wedding - Peabody Library Bookmark\Photo Nov 03, 3 17 22 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+          "storage_parent" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+          "type" : "object",
+          "name" : "Photo Nov 03, 3 17 22 PM.jpg",
+          "name_sort1" : "Photo Nov 03, 3 17 22 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 4919302,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:24:18",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "6860558a174750e8f3bf36d9072f8964",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              4032,
+              3024
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Nov 03, 3 17 22 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      },
+      {
+        "_index" : "archive",
+        "_type" : "_doc",
+        "_id" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark/Photo Nov 03, 3 17 25 PM.jpg",
+        "_score" : 1.0,
+        "_source" : {
+          "storage_path" : """E:\Weiss Memories\Box 11\Mary and Paul Nelson Wedding - Peabody Library Bookmark\Photo Nov 03, 3 17 25 PM.jpg""",
+          "parent" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+          "storage_parent" : "Weiss Memories/Box 11/Mary and Paul Nelson Wedding - Peabody Library Bookmark",
+          "type" : "object",
+          "name" : "Photo Nov 03, 3 17 25 PM.jpg",
+          "name_sort1" : "Photo Nov 03, 3 17 25 PM.jpg",
+          "name_sort2" : 0,
+          "is_derived" : false,
+          "subsumed" : false,
+          "storage_md" : {
+            "size" : 1004075,
+            "modified" : "2019-02-02T20:17:28",
+            "created" : "2019-02-02T20:24:18",
+            "ext" : "jpg"
+          },
+          "tech_md" : {
+            "signature" : "fbd33f5bb0c2b14a2b253fdd49c80820",
+            "dpi" : [
+              72.0,
+              72.0
+            ],
+            "size" : [
+              1895,
+              2056
+            ],
+            "_module_type" : "PIL:JPEG",
+            "mime" : "image/jpeg"
+          },
+          "desc_md" : {
+            "title" : "Photo Nov 03, 3 17 25 PM.jpg"
+          },
+          "operations" : [ ]
+        }
+      }
+    ]
+  }
+}
