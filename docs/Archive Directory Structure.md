@@ -50,7 +50,7 @@ Basic structural rules:
 - The name of the archive:  "Weiss Memories"
 
 
-
+```
  Directory of H:\482559\Root\Weiss Memories
 
 10/11/2020  09:15 PM    <DIR>          .
@@ -63,11 +63,13 @@ Basic structural rules:
 10/11/2020  09:15 PM                22 inventory.json
                1 File(s)             22 bytes
                7 Dir(s)  2,414,786,162,688 bytes free
+```
 
 ##Folders
 
 -  Every folder contains an inventory.json listing metadata for that folder.
 
+```
 H:\482559\Root\Weiss Memories\Box 11>dir
  Volume in drive H is Recovery
  Volume Serial Number is C48D-E757
@@ -109,12 +111,13 @@ H:\482559\Root\Weiss Memories\Box 11>dir
 10/27/2019  09:20 PM    <DIR>          Xmas Photos - 1993
                1 File(s)             22 bytes
               32 Dir(s)  2,414,786,162,688 bytes free
-              
+``` 
               
 ##inventory.json
 
 Holds storage and technical metadata on the files within the folder:
 
+```
 {
   "contents": [
     {
@@ -165,4 +168,4 @@ Holds storage and technical metadata on the files within the folder:
     }
   ]
 }
-
+```

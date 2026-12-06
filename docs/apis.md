@@ -4,20 +4,25 @@
 
 Simple test to see if the API is up and running.
 
+```
 C:\dev\HomeArchiveUI>curl http://localhost:5000/api/test
 {"status_msg":"ok","test":"completed"}
+```
 
 #### GET /api/status
 
 Returns basic statistics about the metadata store.
 
+```
 C:\dev\HomeArchiveUI>curl http://localhost:5000/api/status
 {"server_time":"2026-12-06T14:21:59","status_msg":"ok","total_files":15587,"total_folders":327,"total_records":10000}
+```
 
 #### GET /api/item/&lt;path:item_id&gt;
 
 Get the item from the metadata store. If the item is a folder, then return a list of its children.
 
+```
 C:\dev\HomeArchiveUI>curl "http://localhost:5000/api/item/Weiss%20Memories"
 {"_id":"Weiss Memories","children":[{"_id":"Weiss Memories/Box 10","desc_md":{"title":"Box 10"},"name":"Box 10","parent":"Weiss Memories","type":"container"},{"_id":"Weiss Memories/Box 11","desc_md":{"title":"Box 11"},"name":"Box 11","parent":"Weiss Memories","type":"container"},{"_id":"Weiss Memories/Box 12","desc_md":{"title":"Box 12"},"name":"Box 12","parent":"Weiss Memories","type":"container"},{"_id":"Weiss Memories/Box 13","desc_md":{"title":"Box 13"},"name":"Box 13","parent":"Weiss Memories","type":"container"},{"_id":"Weiss Memories/Box of Abacus Magazines","desc_md":{"title":"Box of Abacus Magazines"},"name":"Box of Abacus Magazines","parent":"Weiss Memories","type":"container"}],"desc_md":{"title":"Weiss Memories"},"name":"Weiss Memories","operations":[{"degrees":-90,"timestamp":"2020-07-04T15:49:39","type":"simple-rotate"}],"parent":"_root","status_msg":"ok","storage_parent":"_root","storage_path":"E:\\Weiss Memories","took":17,"type":"container"}
 
@@ -27,6 +32,7 @@ C:\dev\HomeArchiveUI>curl "http://localhost:5000/api/item/Weiss%20Memories/Box%2
 
 C:\dev\HomeArchiveUI>curl "http://localhost:5000/api/item/Weiss%20Memories/Box%2010/Monthly%20-%201976/IMG_0021.jpg"
 {"_id":"Weiss Memories/Box 10/Monthly - 1976/IMG_0021.jpg","children":null,"desc_md":{"title":"IMG_0021.jpg"},"name":"IMG_0021.jpg","operations":[],"parent":"Weiss Memories/Box 10/Monthly - 1976","status_msg":"ok","storage_md":{"created":"2020-08-22T20:39:58","ext":"jpg","modified":"2020-08-22T20:39:58","size":7162946},"storage_parent":"Weiss Memories/Box 10/Monthly - 1976","storage_path":"E:\\Weiss Memories\\Box 10\\Monthly - 1976\\IMG_0021.jpg","tech_md":{"_module_type":"PIL:JPEG","dpi":[600,600],"mime":"image/jpeg","signature":"b078a8b4a199132499768a9789199f9c","size":[5100,7015]},"took":0,"type":"object"}
+```
 
 
 
@@ -34,8 +40,10 @@ C:\dev\HomeArchiveUI>curl "http://localhost:5000/api/item/Weiss%20Memories/Box%2
 
 Fetch the list of operations already applied to the specified item. 
 
+```
 C:\dev\HomeArchiveUI>curl "http://localhost:5000/api/operations/fetch/Weiss%20Memories/Box%2010/Monthly%20-%201976/IMG_0021.jpg"
 []
+```
 
 #### POST /api/operations/execute
 
