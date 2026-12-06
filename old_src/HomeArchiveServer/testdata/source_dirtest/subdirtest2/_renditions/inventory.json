@@ -1,0 +1,55 @@
+{
+  "contents": [
+    {
+      "name": "img052_large.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 114909,
+        "modified": "2018-11-25T20:12:43.107645",
+        "created": "2018-11-25T20:12:43.089600",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "aab348cb0f5084e3b3045f5cf9824533",
+        "mime": "unknown",
+        "error": {
+          "msg": "Unable to find a working analyzer for file C:\\Users\\pnelsonst\\Desktop\\ScanningProject\\test\\..\\testdata\\source_dirtest\\subdirtest2\\_renditions\\img052_large.jpg"
+        }
+      }
+    },
+    {
+      "name": "img362_large.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 220347,
+        "modified": "2018-11-25T20:12:43.671050",
+        "created": "2018-11-25T20:12:43.655010",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "1e63b83bcf5f56e2e429cc1ade45e6c1",
+        "mime": "unknown",
+        "error": {
+          "msg": "Unable to find a working analyzer for file C:\\Users\\pnelsonst\\Desktop\\ScanningProject\\test\\..\\testdata\\source_dirtest\\subdirtest2\\_renditions\\img362_large.jpg"
+        }
+      }
+    },
+    {
+      "name": "img407_large.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 73492,
+        "modified": "2018-11-25T20:12:44.161272",
+        "created": "2018-11-25T20:12:44.143227",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "e5fe41e5b87d340d0274608f3341c93a",
+        "mime": "unknown",
+        "error": {
+          "msg": "Unable to find a working analyzer for file C:\\Users\\pnelsonst\\Desktop\\ScanningProject\\test\\..\\testdata\\source_dirtest\\subdirtest2\\_renditions\\img407_large.jpg"
+        }
+      }
+    }
+  ]
+}

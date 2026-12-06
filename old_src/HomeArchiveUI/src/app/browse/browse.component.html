@@ -1,0 +1,179 @@
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined" rel="stylesheet">
+
+<!--FOR TESTING SELECTION COUNTS:  {{this.subItemCount}} - {{this.selectedCount}} = {{this.numSelected()}} = images {{this.imageSelectedCount}} : folder {{this.folderSelectedCount}}-->
+
+<mat-toolbar class="parent-nav" color="white">
+    <div class="parent-folder" *ngFor="let parent of parentFolders; let i=index">
+        <span *ngIf="i > 0">&nbsp;/&nbsp;</span>
+        <span [class.parent-link]="i < (parentFolders.length-1)" class="parent-text"
+           (click)="gotoItem(getParentFolderId(i))">{{parent}}</span>
+    </div>
+    <!-- 
+    &nbsp;&nbsp;-&nbsp;&nbsp;{{testPath}}&nbsp;&nbsp;-
+    &nbsp;&nbsp;{{testPathSize}}&nbsp;&nbsp;
+    -->
+    <span class="browse-nav-spacer"></span>
+    <ng-container *ngIf="md_object">
+        <mat-icon class="icon-tool-larger" matTooltip="Undo {{undo_text()}} (CTRL-Z)"
+                  [ngClass]="has_undo() ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="undo()"
+        >undo</mat-icon>
+        <mat-icon class="icon-tool-larger" matTooltip="Redo {{redo_text()}} (CTRL-Y)"
+                  [ngClass]="has_redo() ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="redo()"
+        >redo</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool-larger icon-tool-enabled" matTooltip="Rotate image 90 degrees counter-clockwise"
+                  (click)="execOp('rotate', {'degrees':-90})">rotate_left</mat-icon>
+        <mat-icon class="icon-tool-larger icon-tool-enabled" matTooltip="Rotate image 90 degrees clockwise"
+                  (click)="execOp('rotate', {'degrees':90})" >rotate_right</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool-larger icon-tool-enabled" matTooltip="Flip image left-right"
+                  (click)="execOp('flip', {'direction':'horizontal'})"
+        >flip</mat-icon>
+        <mat-icon class="icon-tool-larger icon-tool-enabled" style="transform: rotate(90deg)" matTooltip="Flip image top-bottom"
+                  (click)="execOp('flip', {'direction':'vertical'})"
+        >flip</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool-larger" matTooltip="Reset image back to original, remove all image operations."
+                  [ngClass]="numOperations() > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="execOp('revert-all', {'direction':'vertical'})"
+        >skip_previous</mat-icon>
+        <mat-icon class="icon-tool-larger" matTooltip="Revert to previous, remove one image operation (no matter what it is)"
+                  [ngClass]="numOperations() > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  style="transform: rotate(180deg)"
+                  (click)="execOp('revert', {'direction':'vertical'})"
+        >play_arrow</mat-icon>
+
+    </ng-container>
+    <ng-container *ngIf="md_folder">
+        Position:{{md_folder.position}}<br/>
+        <span class="selected-count" *ngIf="selectedCount > 0">{{selectedCount}} Selected <span class="toolbar-separator">|</span></span>
+
+        <mat-icon class="icon-tool-larger" matTooltip="Undo {{undo_text()}} (CTRL-Z)"
+                  [ngClass]="has_undo() ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="undo()"
+        >undo</mat-icon>
+        <mat-icon class="icon-tool-larger" matTooltip="Redo {{redo_text()}} (CTRL-Y)"
+                  [ngClass]="has_redo() ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="redo()"
+        >redo</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool" matTooltip="Select All (CTRL-A)" aria-label="Button to select all items"
+                  [ngClass]="selectedCount < subItemCount ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="selectAll(true)">check_box</mat-icon>
+        <mat-icon class="icon-tool" matTooltip="De-Select All (ESC)" aria-label="Button to de-select all items"
+                  [ngClass]="this.selectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="selectAll(false)">check_box_outline_blank</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool-larger" matTooltip="Rotate selected images counter-clockwise 90-degrees"
+                  [ngClass]="folderSelectedCount == 0 && imageSelectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="execOp('rotate', {'degrees':-90})">rotate_left</mat-icon>
+        <mat-icon class="icon-tool-larger" matTooltip="Rotate selected images clockwise 90-degrees"
+                  [ngClass]="folderSelectedCount == 0 && imageSelectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="execOp('rotate', {'degrees':90})" >rotate_right</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool-larger" matTooltip="Flip selected images left-right"
+                  [ngClass]="folderSelectedCount == 0 && imageSelectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="execOp('flip', {'direction':'horizontal'})"
+        >flip</mat-icon>
+        <mat-icon class="icon-tool-larger" matTooltip="Flip selected images top-bottom"
+                  style="transform: rotate(90deg)"
+                  [ngClass]="folderSelectedCount == 0 && imageSelectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="execOp('flip', {'direction':'vertical'})"
+        >flip</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="icon-tool-larger" matTooltip="Reset selected images, remove all operations, return to original"
+                  [ngClass]="folderSelectedCount == 0 && imageSelectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  (click)="execOp('revert-all', {'direction':'vertical'})"
+        >skip_previous</mat-icon>
+        <mat-icon class="icon-tool-larger" matTooltip="Revert one operation on all selected images (no matter what it is)"
+                  [ngClass]="folderSelectedCount == 0 && imageSelectedCount > 0 ? 'icon-tool-enabled' : 'icon-tool-disabled'"
+                  style="transform: rotate(180deg)"
+                  (click)="execOp('revert', {'direction':'vertical'})"
+        >play_arrow</mat-icon>
+
+        <span class="toolbar-separator">|</span>
+        <mat-icon class="material-icons-outlined icon-tool" matTooltip="Smallest Image Display Size"
+                  (click)="setSizeSlider(0)">image</mat-icon>
+        <mat-slider [value]="cardSizeSlider"   matTooltip="Change Image Display Size"
+                    (input)="sizeSliderInput($event)"></mat-slider>
+        <mat-icon class="material-icons-outlined icon-tool-larger"   matTooltip="Largest Image Display Size"
+                  (click)="setSizeSlider(100)">image</mat-icon>
+
+    </ng-container>
+</mat-toolbar>
+
+<div #scrollContent class="main-content" *ngIf="loaded()">
+    <ng-container *ngIf="!hasError(); else showError">
+        <div *ngIf="md_folder" fxLayout="row wrap" fxLayoutAlign="flex-start">
+            <!-- FOLDERS -->
+            <ng-container *ngFor="let subItem of subItems">
+                <ng-container *ngIf="subItem.type == 'container'">
+                  <mat-card class="browse-card container"
+                            [ngClass]="subItem.selected ? 'card-selected' : ''"
+                            [style.width]="cardSize"
+                            (click)="clickCard(subItem._id, $event);">
+                      <div class="folder-header">
+                          <div  class="folder-controls">
+                              <mat-checkbox #folderCheck class="card-checkbox" color="accent"
+                                            (click)="select(subItem, $event.shiftKey)"
+                                            [(ngModel)]="subItem.selected"
+                                            (ngModelChange)="myModelChanged(subItem)"
+                              ></mat-checkbox>
+                              <mat-icon class="material-icons-outlined card-folder-icon">folder</mat-icon>
+                          </div>
+                          <div class="folder-title" [style.font-size]="titleFontSize">{{subItem.desc_md.title}}</div>
+                      </div>
+                  </mat-card>
+                </ng-container>
+                <ng-container *ngIf="subItem.type == 'object'">
+                    <mat-card class="browse-card image-card"
+                              [ngClass]="subItem.selected ? 'card-selected' : ''"
+                              [style.width]="cardSize" >
+                        <div class="image-card-header">
+                            <mat-checkbox #checkboxCheck class="card-checkbox" color="accent"
+                                          (click)="select(subItem, $event.shiftKey)"
+                                          [(ngModel)]="subItem.selected"
+                                          (ngModelChange)="myModelChanged(subItem)"
+                            ></mat-checkbox>
+                            <div class="image-card-title" [style.font-size]="titleFontSize" (click)="gotoItem(subItem._id)">{{subItem.desc_md.title}}</div>
+                            <a href="{{getDownloadUrl(subItem._id)}}" title="Download {{subItem.name}}" download="{{subItem.name}}" target="_blank">
+                                <mat-icon class="icon-tool-larger icon-tool-enabled">get_app</mat-icon>
+                            </a>
+                        </div>
+                        <img mat-card-image class="image-card-image"
+                             [src]="getImageUrl(subItem._id) + '?ts=' + getTs(subItem._id, subItem.timestamp)"
+                             [alt]="subItem.desc_md.title"
+                             (click)="gotoItem(subItem._id)"
+                        >
+                    </mat-card>
+                </ng-container>
+            </ng-container>
+          <!-- IMAGES -->
+        </div>
+        <mat-drawer-container *ngIf="md_object" autosize class="image-drawer" >
+            <mat-drawer #drawer class="image-sidenav" mode="side" position="end" opened="true">
+                <div class="image-op-list-header" >Operations:</div>
+                <div matTooltipClass="allow-cr" *ngFor="let op of md_object.operations" class="image-op" [matTooltip]="describeOpArgs(op)">
+                    {{op.type}}
+                </div>
+            </mat-drawer>
+            <div *ngIf="md_object" class="full-image-container">
+                <img [src]="getDownloadUrl(md_object._id) + '?ts=' + getTs(this.md_item._id, this.md_item.timestamp)" [alt]="md_object.desc_md['title']">
+            </div>
+        </mat-drawer-container>
+    </ng-container>
+    <ng-template  #showError>
+        <h3 class="mat-error">Server or communications error: {{md_item.md_error?.message}}</h3>
+    </ng-template>
+
+</div>
+

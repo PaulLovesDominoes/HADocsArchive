@@ -1,0 +1,57 @@
+Family Archive
+
+inventory.json Format
+
+General Rules:
+*  Only have the metadata which is required
+    . Metadata which is hard or lengthy to compute (can always be overwritten)
+    . Metadata for provenance, i.e. where and when did this come from
+    . Descriptive metadata entered by users
+*  Don't duplicate metadata which can be determined by context
+        . For example, no 'name' field inside a folder with the same name
+                >  Allow people to rename folders without having to change the embedded inventory file
+        . What about file contents?
+                >  Things like size, MD5, etc. ?
+                >  Some of this is necessary for provenance (e.g. to know when a file has been tampered with)
+                >  Therefore, compute it and keep it
+                >  Then have rules for updating it as necessary
+
+Fields in "inventory.json":
+
+*  "contents" - Holds an array of information about the contents of the inventory
+    .  One entry per file
+    .  A place to hold human edited mentadata about that item
+    .  Does NOT contain sub-folders, just files
+
+Sub-Fields in "contents":
+*  "name" - The name of the item
+*  "type" - The type of the item, currently everything is "digital-file"
+*  "storage_md" - holds storage metadata about the file
+    .  "size" - Number of bytes in the file
+    .  "created" - ISO 8601 formatted UTC time the file was created
+    .  "modified" - ISO 8601 formatted UTC time the file was created
+    .  "ext" - The file extension
+*  "tech_md" - Holds information about the contents of the file
+    .  "signature" - HEX MD5 Signature for the contents of the file
+    .  "mime" - The IANA mime type of the file, such as "image/jpeg"
+    .  "categories" - List of categories for the file type
+            > Currently only "image" exists
+
+Sub-Fields for Image Files:
+*  "dpi" - The X and Y dots per inch resolution of the image (an array of two integers)
+*  "size" - The X and Y size of the image (as an array of two integers)
+*  "_module_type" - The type of the file, as detected by the plug-in
+        >  This is automatically converted to the appropriate "mime" type
+
+
+{
+  "type":"container",
+  "file-name":"Box 13"
+}
+
+{
+  "type":"item",
+  "file-name":"img244.jpg"
+}
+
+

@@ -1,0 +1,15 @@
+NEXT:
+*  Add 'Z' for UTC for all dates & times in the inventory
+*  Remove MS from all dates and times in the inventory
+    -  Rebuild the inventory
+
+*  BIG WARNINGS WHEN DELETING THINGS FROM THE BACKUP
+DONE *  Remove all _rendition directories and all their contents
+
+
+
+LATER (POSSIBLY):
+
+*  Ensure that the archive directory has "Archive" in the name or path
+*  Ensure that the backup directory has "Backup" in the name or path
+

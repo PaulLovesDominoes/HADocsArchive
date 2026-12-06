@@ -1,0 +1,242 @@
+/*** PARENT NAVIGATION & TOOLBAR ***/
+
+.app-browse {
+  height:100%;
+}
+
+.parent-nav {
+  margin-left:0px;
+  margin-top:0px;
+  margin-bottom:0px;
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.parent-folder {
+  font-size: 16pt;
+  display:inline;
+}
+
+.parent-link {
+  color:blue;
+  cursor:pointer;
+}
+
+.parent-text:focus {
+	outline: none;
+}
+
+.parent-link:hover {
+  text-decoration: underline;
+}
+
+.browse-nav-spacer {
+  flex: 1 1 auto;
+}
+
+
+/*** The CSS for the single image editor ***/
+
+.image-drawer {
+  height:100;
+  width:100%;
+}
+
+.main-content {
+  height:calc(100vh - 64px - 64px - 8px);
+  overflow: auto;
+}
+
+.full-image-container {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  /*  width:100vw;
+  overflow-x:scroll;
+  white-space:nowrap; */
+}
+
+.image-sidenav {
+  min-width: 115px;
+  padding-top:0px;
+}
+
+.image-op {
+  padding-left:12px;
+  padding-top:3px;
+  padding-bottom:3px;
+  padding-right:0px;
+  font-size: 14pt;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  cursor:pointer;
+}
+
+.image-op:hover {
+  background-color: #a6e1ec;
+  color: #1217b6;
+}
+
+.image-op-list-header {
+  padding-left:12px;
+  padding-top:4px;
+  padding-bottom:4px;
+  font-size: 12pt;
+  margin-bottom: 2px;
+  background-color: #d4dfe2;
+  color:black;
+  font-weight: bold;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/*** TOOLBARS ***/
+
+.icon-tool-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 8px;
+  cursor:pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.icon-tool {
+  padding: 8px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.icon-tool-enabled {
+  cursor:pointer;
+  color: #656565;
+}
+
+.icon-tool-enabled:hover {
+  color: #0b0f76;
+  background-color: #c9dae8;
+}
+
+.icon-tool-disabled {
+  color: #e8e8e8;
+}
+
+.icon-tool-larger {
+  font-size:36px;
+  height:36px;
+  width:36px;
+  padding:2px;
+
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.toolbar-separator {
+  margin-left:8px;
+  margin-right:8px;
+  color: #d0cae3;
+}
+
+.selected-count {
+}
+
+/*** CARDS AND IMAGES ***/
+
+.browse-card {
+  margin-bottom: 16px;
+  margin-left: 8px;
+  margin-right: 8px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.1);
+  border-width: 1px;
+  box-shadow: 2px 3px 1px -1px rgba(0,0,0,.2), 0 1px 1px 0 rgba(0, 0, 0, 0.5), 0 1px 3px 0 rgba(0,0,0,.12);
+}
+
+.container {
+  cursor:pointer;
+  padding-bottom:16px;
+}
+
+.card-checkbox {
+  padding-top:5px;
+  padding-left:8px;
+  padding-right:8px;
+  padding-bottom:8px;
+}
+
+.card-folder-icon {
+  margin-left: 2px;
+  margin-right:10px;
+  font-size: 30px;
+  height: 30px;
+  width: 30px;
+}
+
+.card-selected {
+  background-color: rgba(255, 200, 0, 0.31);
+  border-width: 1px;
+  border-color: rgb(255, 191, 0);
+}
+
+/** FOLDER CARD STYLING - e.g. a folder within a folder  **/
+
+.folder-header {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.folder-controls {
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.folder-title {
+  margin-top:4px;
+  flex-grow: 1;
+  height:100%;
+}
+
+.folder-icon {
+  margin-left:12px;
+  margin-right:4px;
+  height:100%;
+}
+
+/** IMAGE CARD STYLING - e.g. an image within a folder  **/
+
+.image-card {
+  padding-bottom: 0;
+  cursor:pointer;
+}
+
+.image-card-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom:16px;
+}
+
+.image-card-image {
+}
+
+.image-card-title {
+  margin-bottom: 4px;
+  margin-top:4px;
+  flex-grow: 1;
+}
+
+.image-button {
+  color: black;
+  padding: 4px;
+  border-radius: 3px;
+}
+
+.image-button:hover {
+  color:#ffd740;
+  background-color:#AA99AA;
+}

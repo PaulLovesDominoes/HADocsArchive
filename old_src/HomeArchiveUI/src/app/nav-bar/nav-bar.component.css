@@ -1,0 +1,49 @@
+.sidenav-container {
+
+}
+
+.sidenav {
+  width: 200px;
+}
+
+.sidenav .mat-toolbar {
+  background: inherit;
+  padding: 0;
+}
+
+.mat-toolbar.mat-primary {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+}
+
+.nav-bar-fill-remaining-space {
+  /* This fills the remaining space, by using flexbox. 
+     Every toolbar row uses a flexbox row layout. */
+  flex: 1 1 auto;
+}
+
+.nav-bar-content {
+  margin: 0 8px;
+  padding: 24px 0;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+a {
+  color:white;
+  text-decoration:none;
+}
+
+.nav-bar-content:hover {
+  background-color:rgba(255, 255, 255, 0.26);
+  color: black;
+}
+
+.nav-button-active {
+  background-color:rgba(255, 255, 255, 0.5);
+  color: black;
+}
+

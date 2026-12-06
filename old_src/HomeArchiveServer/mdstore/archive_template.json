@@ -1,0 +1,51 @@
+{
+    "index_patterns": ["archive", "archive*"],
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas" : 1,
+      "index.indexing.slowlog.threshold.index.info": "0s",
+      "index.indexing.slowlog.level": "info"
+    },
+    "mappings": {
+      "_doc": {
+        "_source": { "enabled": true },
+        "properties": {
+          "type": { "type":"keyword" },
+          "name": { "type":"keyword" },
+          "name_sort1": { "type":"keyword" },
+          "name_sort2": { "type":"long" },
+          "storage_folder": { "type":"keyword" },
+          "parent" : { "type":"keyword" },
+          "storage_parent": { "type":"keyword" },
+          "is_derived": { "type":"boolean" },
+          "storage_md": {
+              "properties": {
+                "size": { "type":"long" },
+                "modified": { "type":"date", "format":"strict_date_hour_minute_second||date_optional_time" },
+                "created": { "type":"date", "format":"strict_date_hour_minute_second||date_optional_time" },
+                "ext": {"type":"keyword" }
+              }
+          },
+          "tech_md": {
+              "properties": {
+                "signature": { "type":"keyword" }, 
+                "dpi": { "type":"integer" },
+                "size": { "type":"integer" },
+                "_module_type": { "type":"text" },
+                "mime": {"type":"text" }
+            }
+          },
+          "desc_md": {
+             "properties": {
+                "title": { "type":"keyword" },
+                "type": { "type":"text" },
+                "notes": { "type":"text" }
+             }
+          },
+          "operations": {
+              "enabled":false
+          }
+        }
+      }
+    }
+  }

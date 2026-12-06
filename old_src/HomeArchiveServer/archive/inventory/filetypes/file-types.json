@@ -1,0 +1,18 @@
+[
+  {
+    "type":"image",
+    "mime":"image/tiff",
+    "extensions":["tiff", "tif"],
+    "analyzers":[
+      {"module":"PIL", "mappings":["TIFF"]}
+    ]
+  },
+  {
+    "type":"image",
+    "mime":"image/jpeg",
+    "extensions":["jpeg", "jpg"],
+    "analyzers":[
+      {"module":"PIL", "mappings":["JPEG"]}
+    ]
+  }
+]

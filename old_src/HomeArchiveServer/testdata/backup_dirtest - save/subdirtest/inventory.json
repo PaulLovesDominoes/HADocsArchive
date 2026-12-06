@@ -1,0 +1,73 @@
+{
+  "contents": [
+    {
+      "name": "img090.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 1703321,
+        "modified": "2018-02-03T18:36:30.020495",
+        "created": "2018-05-19T13:54:12.035648",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "d135d46e7a59174e91ca6ecc2d04fe44",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          5100,
+          7019
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "img208.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 2404861,
+        "modified": "2018-05-19T13:25:23.584524",
+        "created": "2018-05-19T13:52:47.696499",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "7d21c89005db715bc164f1e7bdd58aa2",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          2387,
+          3404
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "name": "img210.jpg",
+      "type": "digital-file",
+      "storage_md": {
+        "size": 5075335,
+        "modified": "2018-02-03T21:59:44.154021",
+        "created": "2018-05-19T13:52:47.712099",
+        "ext": "jpg"
+      },
+      "tech_md": {
+        "signature": "7ff4631823e84ae56d0041d2ab6cc4a8",
+        "dpi": [
+          600,
+          600
+        ],
+        "size": [
+          4882,
+          3545
+        ],
+        "_module_type": "PIL:JPEG",
+        "mime": "image/jpeg"
+      }
+    }
+  ]
+}
